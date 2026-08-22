@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coures selection</title>
+
+    <style>
+        .abc1{
+            border:2px solid black;
+            width: 700px;
+            margin-inline-start: 330px;
+            padding: 20px;
+            
+        }
+        .img{
+            height: 20px;
+            width: 30px;
+            
+        }
+        .as1{
+            padding: 5px;
+            width: 300px;
+        }
+
+        .as2{
+            padding: 5px;
+            width: 300px;
+        }
+
+        .as3{
+            padding: 5px;
+            width: 300px;
+        }
+
+        .as4{
+            padding: 5px;
+            width: 300px;
+        }
+
+        .as5{
+            padding: 5px;
+            width: 300px;
+        }
+
+        .as11{
+            padding: 5px;
+            width: 300px;
+        }
+
+        body{
+            background-color:lightblue;
+        }
+          
+
+        
+       
+        
+    </style>
+</head>
+<body>
+    <center>
+    <h1 style="color: wheat; background-color: red;">🚀Admission Form🚀</h1>
+
+    <label style="color: purple;" for="name" ><h3>Name:</h3></label>
+    <input class="as11" type="text" id="name" placeholder=" Enter The Name" onchange="namechange()" >
+
+    
+
+    <h3 style="color:purple;">🚀Below Her Select The Course</h3>
+    
+    <select class="as1" onchange="change1()" id="course">
+        <option></option>
+        <option>MERN Stack</option>
+        <option>Pythan Full Stack</option>
+        <option>Aritificial Intelligence</option>
+        <option>Data Science</option>
+    </select>
+   
+<h3 style="color:purple;"  >🚀Below Her Select The Course Duration</h3>
+<br><br>
+    <select class="as2" onchange="change2()" id="courseduration">
+        <option></option>
+        <option>2-3 Months</option>
+        <option>3-6 Months</option>
+        <option>6-9 Months</option>
+        <option>7-9 Months</option>
+        <option>10-12 Months</option>
+    </select><br><br>
+   
+<h3 style="color:purple;" >🚀Below Her Select The Academies </h3>
+<br><br>
+     <select  class="as3" onchange="change3()" id="academies">
+        <option></option>
+        <option> Besant Academise</option>
+        <option> Scaler Academise</option>
+        <option>Vinsup Academise</option>
+        <option> Naeesh Academise</option> 
+    </select>
+    
+<h3 style="color:purple;">🚀Below Her Select The Amount</h3>
+<br><br>
+    <select  class="as4"   onchange="change4()" id="amount">
+        <option></option>
+        <option>Full Amount</option>
+        <option>Half Amount</option>
+        <option>EMI Amount</option>
+    </select><br><br>
+    
+<h3 style="color:purple;">🚀Below Her Select The IRP or JRP</h3>
+<br><br>
+    <select class="as2" onchange="change5()" id="irp">
+        <option></option>
+        <option>IRP</option>
+        <option>JRP</option>
+    </select>
+    </center>
+
+
+
+
+<div class="img"></div>
+
+ 
+<div class="abc1">
+    <h4>⭐ NAME:<P id="printname"></P></h4>
+    <hr>
+    <h4>⭐ COURSE:<p id="print1"></p></h4>
+    <hr>
+    <h4>⭐ Course Duration:<p id="print2"></p></h4>
+    <hr>
+    <h4>⭐ Academies:<p id="print3"></p></h4>
+    <hr>
+    <h4>⭐ Amount Pay Like:<p id="print4"></p></h4>
+    <hr>
+    <h4 id="p5">⭐ IRP or JRP:<p id="print5"></p></h4>
+</div>
+
+<script>
+    function namechange(){
+        let name = document.getElementById("name").value;
+        document.getElementById("printname").innerHTML = "Your Name: "+ name;
+    }
+
+
+
+        function change1(){
+            let function1 = document.getElementById("course").value;
+            document.getElementById("print1").innerHTML = "your selected course is  :"+function1;
+        }
+
+        function change2(){
+            let function2 = document.getElementById("courseduration").value;
+            document.getElementById("print2").innerHTML = "Your Courseduration is  :"+function2;
+        }
+
+         function change3(){
+            let function3= document.getElementById("academies").value;
+            document.getElementById("print3").innerHTML = "Your Selected Academies is :"+function3;
+        }
+
+         function change4(){
+            let function4= document.getElementById("amount").value;
+            document.getElementById("print4").innerHTML = "Your Select the Amount Pay of : "+function4;
+        }
+
+         function change5(){
+            let function5= document.getElementById("irp").value;
+            document.getElementById("print5").innerHTML ="Your Select the : " +function5;
+        }
+
+
+    </script>
+    
+</body>
+</html>
+
